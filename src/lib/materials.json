@@ -1,0 +1,569 @@
+{
+  "carpet": {
+    "name": "Carpet",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.02,
+      "500hz": 0.06,
+      "1000hz": 0.15,
+      "2000hz": 0.25,
+      "4000hz": 0.45
+    }
+  },
+  "concreteRoughFloor": {
+    "name": "Concrete (unpainted, rough finish)",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.02,
+      "500hz": 0.04,
+      "1000hz": 0.06,
+      "2000hz": 0.08,
+      "4000hz": 0.10
+    }
+  },
+  "concreteSealed": {
+    "name": "Concrete (sealed or painted)",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.01,
+      "500hz": 0.02,
+      "1000hz": 0.02,
+      "2000hz": 0.02,
+      "4000hz": 0.02
+    }
+  },
+  "marbleFloor": {
+    "name": "Marble or glazed tile",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.01,
+      "500hz": 0.01,
+      "1000hz": 0.01,
+      "2000hz": 0.02,
+      "4000hz": 0.02
+    }
+  },
+  "vinylTile": {
+    "name": "Vinyl tile or linoleum on concrete",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.02,
+      "250hz": 0.03,
+      "500hz": 0.03,
+      "1000hz": 0.03,
+      "2000hz": 0.03,
+      "4000hz": 0.02
+    }
+  },
+  "woodParquet": {
+    "name": "Wood parquet on concrete",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.04,
+      "250hz": 0.04,
+      "500hz": 0.07,
+      "1000hz": 0.06,
+      "2000hz": 0.06,
+      "4000hz": 0.07
+    }
+  },
+  "woodJoistFloor": {
+    "name": "Wood flooring on joists",
+    "surfaces": ["floor"],
+    "coefficients": {
+      "125hz": 0.15,
+      "250hz": 0.11,
+      "500hz": 0.10,
+      "1000hz": 0.07,
+      "2000hz": 0.06,
+      "4000hz": 0.07
+    }
+  },
+    "brickPainted": {
+    "name": "Brick (painted)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.01,
+      "500hz": 0.02,
+      "1000hz": 0.02,
+      "2000hz": 0.02,
+      "4000hz": 0.03
+    }
+  },
+  "concreteBlockCoarse": {
+    "name": "Concrete block (coarse)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.36,
+      "250hz": 0.44,
+      "500hz": 0.31,
+      "1000hz": 0.29,
+      "2000hz": 0.39,
+      "4000hz": 0.25
+    }
+  },
+  "concreteBlockPainted": {
+    "name": "Concrete block (painted)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.10,
+      "250hz": 0.05,
+      "500hz": 0.06,
+      "1000hz": 0.07,
+      "2000hz": 0.09,
+      "4000hz": 0.08
+    }
+  },
+  "concreteRoughWall": {
+    "name": "Concrete (poured, rough, unpainted)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.02,
+      "500hz": 0.04,
+      "1000hz": 0.06,
+      "2000hz": 0.08,
+      "4000hz": 0.10
+    }
+  },
+  "woodDoor": {
+    "name": "Doors (solid wood panels)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.10,
+      "250hz": 0.07,
+      "500hz": 0.05,
+      "1000hz": 0.04,
+      "2000hz": 0.04,
+      "4000hz": 0.04
+    }
+  },
+  "glassLargePane": {
+    "name": "Glass (6 mm plate, large pane)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.18,
+      "250hz": 0.06,
+      "500hz": 0.04,
+      "1000hz": 0.03,
+      "2000hz": 0.02,
+      "4000hz": 0.02
+    }
+  },
+  "plasterboardWall": {
+    "name": "Plasterboard (12 mm on studs)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.29,
+      "250hz": 0.10,
+      "500hz": 0.06,
+      "1000hz": 0.05,
+      "2000hz": 0.04,
+      "4000hz": 0.04
+    }
+  },
+  "plasterMasonry": {
+    "name": "Plaster (gypsum/lime on masonry)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.02,
+      "500hz": 0.02,
+      "1000hz": 0.03,
+      "2000hz": 0.04,
+      "4000hz": 0.05
+    }
+  },
+  "plasterLath": {
+    "name": "Plaster (gypsum/lime on wood lath)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.14,
+      "250hz": 0.10,
+      "500hz": 0.06,
+      "1000hz": 0.05,
+      "2000hz": 0.04,
+      "4000hz": 0.04
+    }
+  },
+
+  "draperyFlat10oz": {
+    "name": "Drapery (10 oz/yd², flat)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.04,
+      "250hz": 0.05,
+      "500hz": 0.11,
+      "1000hz": 0.18,
+      "2000hz": 0.30,
+      "4000hz": 0.35
+    }
+  },
+  "draperyFlat14oz": {
+    "name": "Drapery (14 oz/yd², flat)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.05,
+      "250hz": 0.07,
+      "500hz": 0.13,
+      "1000hz": 0.22,
+      "2000hz": 0.32,
+      "4000hz": 0.35
+    }
+  },
+  "draperyFlat18oz": {
+    "name": "Drapery (18 oz/yd², flat)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.05,
+      "250hz": 0.12,
+      "500hz": 0.35,
+      "1000hz": 0.48,
+      "2000hz": 0.38,
+      "4000hz": 0.36
+    }
+  },
+  "draperyPleated14oz": {
+    "name": "Drapery (14 oz/yd², pleated 50%)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.07,
+      "250hz": 0.31,
+      "500hz": 0.49,
+      "1000hz": 0.75,
+      "2000hz": 0.70,
+      "4000hz": 0.60
+    }
+  },
+  "draperyPleated18oz": {
+    "name": "Drapery (18 oz/yd², pleated 50%)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.14,
+      "250hz": 0.35,
+      "500hz": 0.53,
+      "1000hz": 0.75,
+      "2000hz": 0.70,
+      "4000hz": 0.60
+    }
+  },
+  "fiberglass25mm": {
+    "name": "Fiberglass board (25 mm)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.06,
+      "250hz": 0.20,
+      "500hz": 0.65,
+      "1000hz": 0.90,
+      "2000hz": 0.95,
+      "4000hz": 0.98
+    }
+  },
+  "fiberglass50mm": {
+    "name": "Fiberglass board (50 mm)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.18,
+      "250hz": 0.76,
+      "500hz": 0.99,
+      "1000hz": 0.99,
+      "2000hz": 0.99,
+      "4000hz": 0.99
+    }
+  },
+  "fiberglass75mm": {
+    "name": "Fiberglass board (75 mm)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.53,
+      "250hz": 0.99,
+      "500hz": 0.99,
+      "1000hz": 0.99,
+      "2000hz": 0.99,
+      "4000hz": 0.99
+    }
+  },
+  "fiberglass100mm": {
+    "name": "Fiberglass board (100 mm)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.99,
+      "250hz": 0.99,
+      "500hz": 0.99,
+      "1000hz": 0.99,
+      "2000hz": 0.99,
+      "4000hz": 0.97
+    }
+  },
+
+  "plasterboardCeiling": {
+    "name": "Plasterboard (12 mm in suspended grid)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.15,
+      "250hz": 0.11,
+      "500hz": 0.04,
+      "1000hz": 0.04,
+      "2000hz": 0.07,
+      "4000hz": 0.08
+    }
+  },
+  "metalPanels25mm": {
+    "name": "Underlay in perforated metal panels (25 mm batts)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.51,
+      "250hz": 0.78,
+      "500hz": 0.57,
+      "1000hz": 0.77,
+      "2000hz": 0.90,
+      "4000hz": 0.79
+    }
+  },
+  "metalDeck25mm": {
+    "name": "Metal deck (perforated channels, 25 mm batts)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.19,
+      "250hz": 0.69,
+      "500hz": 0.99,
+      "1000hz": 0.88,
+      "2000hz": 0.52,
+      "4000hz": 0.27
+    }
+  },
+  "metalDeck75mm": {
+    "name": "Metal deck (perforated channels, 75 mm batts)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.73,
+      "250hz": 0.99,
+      "500hz": 0.99,
+      "1000hz": 0.89,
+      "2000hz": 0.52,
+      "4000hz": 0.31
+    }
+  },
+  "sprayedCellulose16mm": {
+    "name": "Sprayed cellulose fibre (16 mm on solid backing)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.05,
+      "250hz": 0.16,
+      "500hz": 0.44,
+      "1000hz": 0.79,
+      "2000hz": 0.90,
+      "4000hz": 0.91
+    }
+  },
+  "sprayedCellulose25mmSolid": {
+    "name": "Sprayed cellulose fibre (25 mm on solid backing)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.08,
+      "250hz": 0.29,
+      "500hz": 0.75,
+      "1000hz": 0.98,
+      "2000hz": 0.93,
+      "4000hz": 0.76
+    }
+  },
+  "sprayedCellulose25mmLath": {
+    "name": "Sprayed cellulose fibre (25 mm on timber lath)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.47,
+      "250hz": 0.90,
+      "500hz": 1.10,
+      "1000hz": 1.03,
+      "2000hz": 1.05,
+      "4000hz": 1.03
+    }
+  },
+  "sprayedCellulose32mm": {
+    "name": "Sprayed cellulose fibre (32 mm on solid backing)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.10,
+      "250hz": 0.30,
+      "500hz": 0.73,
+      "1000hz": 0.92,
+      "2000hz": 0.98,
+      "4000hz": 0.98
+    }
+  },
+  "sprayedCellulose75mm": {
+    "name": "Sprayed cellulose fibre (75 mm on solid backing)",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.70,
+      "250hz": 0.95,
+      "500hz": 1.00,
+      "1000hz": 0.85,
+      "2000hz": 0.85,
+      "4000hz": 0.90
+    }
+  },
+    "woodRoofDecking": {
+    "name": "Wood tongue-and-groove roof decking",
+    "surfaces": ["ceiling"],
+    "coefficients": {
+      "125hz": 0.24,
+      "250hz": 0.19,
+      "500hz": 0.14,
+      "1000hz": 0.08,
+      "2000hz": 0.13,
+      "4000hz": 0.10
+    }
+  },
+    "brickNatural": {
+    "name": "Brick (natural)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.03,
+      "250hz": 0.03,
+      "500hz": 0.03,
+      "1000hz": 0.04,
+      "2000hz": 0.05,
+      "4000hz": 0.07
+    }
+  },
+    "concretePouredRough": {
+    "name": "Concrete (poured, rough, unpainted)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.01,
+      "250hz": 0.02,
+      "500hz": 0.04,
+      "1000hz": 0.06,
+      "2000hz": 0.08,
+      "4000hz": 0.10
+    }
+  },
+  "doorsSolidWood": {
+    "name": "Doors (solid wood panels)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.10,
+      "250hz": 0.07,
+      "500hz": 0.05,
+      "1000hz": 0.04,
+      "2000hz": 0.04,
+      "4000hz": 0.04
+    }
+  },
+  "glassSmallPane": {
+    "name": "Glass (small pane)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.04,
+      "250hz": 0.04,
+      "500hz": 0.03,
+      "1000hz": 0.03,
+      "2000hz": 0.02,
+      "4000hz": 0.02
+    }
+  },
+  "plasterWoodLath": {
+    "name": "Plaster (gypsum or lime, on wood lath)",
+    "surfaces": ["wall", "ceiling"],
+    "coefficients": {
+      "125hz": 0.14,
+      "250hz": 0.10,
+      "500hz": 0.06,
+      "1000hz": 0.05,
+      "2000hz": 0.04,
+      "4000hz": 0.04
+    }
+  },
+
+  "plywood3mm32mm": {
+    "name": "Plywood (3 mm over 32 mm airspace)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.15,
+      "250hz": 0.25,
+      "500hz": 0.12,
+      "1000hz": 0.08,
+      "2000hz": 0.08,
+      "4000hz": 0.08
+    }
+  },
+  "plywood3mm57mm": {
+    "name": "Plywood (3 mm over 57 mm airspace)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.28,
+      "250hz": 0.20,
+      "500hz": 0.10,
+      "1000hz": 0.10,
+      "2000hz": 0.08,
+      "4000hz": 0.08
+    }
+  },
+  "plywood5mm50mm": {
+    "name": "Plywood (5 mm over 50 mm airspace)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.38,
+      "250hz": 0.24,
+      "500hz": 0.17,
+      "1000hz": 0.10,
+      "2000hz": 0.08,
+      "4000hz": 0.05
+    }
+  },
+  "plywood5mmFiberglass50mm": {
+    "name": "Plywood (5 mm + 25 mm fiberglass in 50 mm airspace)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.42,
+      "250hz": 0.36,
+      "500hz": 0.19,
+      "1000hz": 0.10,
+      "2000hz": 0.08,
+      "4000hz": 0.05
+    }
+  },
+  "plywood6mmAirspaceLightBracing": {
+    "name": "Plywood (6 mm, airspace, light bracing)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.30,
+      "250hz": 0.25,
+      "500hz": 0.15,
+      "1000hz": 0.10,
+      "2000hz": 0.10,
+      "4000hz": 0.10
+    }
+  },
+  "plywood10mmAirspaceLightBracing": {
+    "name": "Plywood (10 mm, airspace, light bracing)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.28,
+      "250hz": 0.22,
+      "500hz": 0.17,
+      "1000hz": 0.09,
+      "2000hz": 0.10,
+      "4000hz": 0.11
+    }
+  },
+  "plywood19mmAirspaceLightBracing": {
+    "name": "Plywood (19 mm, airspace, light bracing)",
+    "surfaces": ["wall"],
+    "coefficients": {
+      "125hz": 0.20,
+      "250hz": 0.18,
+      "500hz": 0.15,
+      "1000hz": 0.12,
+      "2000hz": 0.10,
+      "4000hz": 0.10
+    }
+  }
+}
